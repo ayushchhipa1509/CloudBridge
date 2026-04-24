@@ -1,0 +1,7 @@
+streamlit>=1.30.0
+oci
+azure-storage-blob
+azure-identity
+azure-mgmt-storage
+python-dotenv
+pandas
